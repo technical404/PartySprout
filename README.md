@@ -1,4 +1,4 @@
-# Party Spark
+# Party Sprout
 
 Children's party entertainment directory. Parents search a directory of performers
 (superheroes, princesses, magicians, clowns, mascots, pirates, holiday characters),
